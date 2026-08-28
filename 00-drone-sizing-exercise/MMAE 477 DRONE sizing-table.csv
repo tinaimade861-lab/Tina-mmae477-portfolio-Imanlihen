@@ -1,0 +1,14 @@
+﻿Component,Candidate part,Qty,Unit basis,Mass each (g),Total mass (g),Unit price ($),Total price ($),Source URL,Notes
+Brushless motors,T-Motor VELOX V2207 V2 1750KV,4,motor,35.1,140.4,$13.99,$55.96,https://store.tmotor.com/product/v2207-v2-fpv-motor.html,"common small hobby-drone motor class made for 5–6S setups with roughly 5-inch propellers, also four identical motors also make the propulsion system easy to model and compare."
+4-in-1 ESC,Holybro Tekko32 F4 4-in-1 50A ESC (AM32),1,ESC,13.8,13.8,$62.99,$62.99,https://holybro.com/products/tekko32-f4-4in1-50a-esc ,4–6S; 50 A continuous per channel. Relaces 4 seprate ESC boards
+Propellers + spares,Gemfan Hurricane 51466 V2 (set of 4),2,4-prop set,16.8,33.6,$4.49,$8.98,https://www.getfpv.com/gemfan-hurricane-51466-v2-3-blade-propeller-mck-edition-set-of-4.html ,"Two sets = 8 props total, giving 4 installed + 4 spares; 4.2 g per prop."
+LiPo battery,Tattu R-Line V3 1300mAh 6S 120C,1,battery,208.0,208.0,$52.99,$52.99,https://www.getfpv.com/tattu-r-line-version-3-0-1300mah-6s-120c-lipo-battery.html,"the higher voltage of 6S  can let the motors produce the required power with lower current than a lower-voltage setup, therby improving efficiency and reducing electrical losses."
+Wiring / connector,Lumenier Black XT60 LiPo Pigtail 12AWG (5 pcs),1,5-pigtail pack,45.0,45.0,$12.99,$12.99,https://www.getfpv.com/batteries/black-xt60-lipo-pigtail-12awg-5pcs.html,
+Power distribution,Skystars PDB 30x30 / 20x20,1,PDB,8.9,8.9,$14.99,$14.99,https://pyrodrone.com/products/skystars-pdb-30-5x30-5mm-and-20x20mm,
+Flight controller,Holybro Kakute H7,1,FC,8.0,8.0,$62.00,$62.00,https://holybro.com/products/kakute-h7,its light 
+RC receiver,RadioMaster RP1 V2 ExpressLRS 2.4GHz Nano Receiver,1,receiver,2.2,2.2,$18.99,$18.99,https://radiomasterrc.com/collections/newest-product/products/rp1-expresslrs-2-4ghz-nano-receiver,
+RC transmitter,RadioMaster T8L ELRS Radio Controller,1,transmitter,204.0,204.0,$34.99,$34.99,https://radiomasterrc.com/products/t8l-radio-controller,
+Companion computer,Raspberry Pi 5 4GB,1,computer,46.0,46.0,$110.00,$110.00,https://www.canakit.com/raspberry-pi-5-4gb.html?cid=USD&src=raspberrypi,Runs perception/navigation. 5V power regulator/cooling may add mass later.
+Camera,Raspberry Pi Camera Module 3 Wide NoIR - 12MP 120 Degree - Wide Angle Infrared Lens,1,camera,4.0,4.0,$38.50,$38.50,https://www.adafruit.com/product/5660,
+GPS module,"Holybro Micro M10 GPS w/o case, IST8310",1,GPS,14.0,14.0,$27.99,$27.99,Micro M10 GPS – Holybro Store,"geographic position reference, and included magnetometer provides heading information"
+,,,TOTAL,,523.9,,501.37,,
