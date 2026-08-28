@@ -13,3 +13,7 @@ defense this semester, they ask exactly these questions.
 call?"** If the evidence link is empty, the decision isn't defensible yet.
 That's a to-do, and the last column says what must be modeled or measured
 before it's settled.
+
+MY DECISIONS
+
+I picked Track one because im not a senior and i think i cant use this opportunity to learn more about autonomous systems 
