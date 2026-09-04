@@ -1,0 +1,1 @@
+The most interesting part was trying to get the github to work and also putting my excel in it. choosing the parts was very much fun and it gave me an insight on how much goes into makaing a drone.i also choose track A or one because it sounded the most in depth and because im not a senior. 
