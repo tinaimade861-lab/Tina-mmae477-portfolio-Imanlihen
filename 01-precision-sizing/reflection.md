@@ -17,7 +17,10 @@ For the motor thrust value, I used an independent thrust-stand test by KremerFPV
 The test used an EMAX ECO II 2207 1700KV motor on 6S with a Spitfire T5148_5 5.1-inch 3-blade racing propeller. At maximum throttle, the thrust stand showed approximately:
 
 T_max = 1670 gf
-link to this test: https://www.youtube.com/watch?v=--E1v2EwDhE. 
+
+Link to this test: https://www.youtube.com/watch?v=--E1v2EwDhE. 
+Source name: KremerFPV
+Video: Emax ECO II 2207 - Thrust Tests & Flight Footage
 
 My selected propeller is the Gemfan Hurricane 51466 V2, which is also a 5.1-inch 3-blade propeller. Its pitch is slightly different from the tested propeller, but it is the closest independent test condition I found to my intended build.
 
