@@ -66,4 +66,7 @@ Ignoring self-weight could be reasonable for a rough estimate, depending on the 
 However, It becomes more significant with a longer arm, higher density, larger cross-sectional area, or lower tip thrust.
 
 ## Anything still hard to pin down
-Strength and deflection
+The arm is modeled as a uniform cantilever with an ideal fixed attachment.
+Dimensions and density are nominal; so actual parts may vary.
+The analysis uses hover thrust and excludes maneuvering loads.
+Strength, deflection, and attachment details still need checking.
