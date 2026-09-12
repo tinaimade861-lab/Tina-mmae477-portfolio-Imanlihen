@@ -39,7 +39,7 @@
 - sigma_1 (gf/mm²): +5.1804 (tension)
 - sigma_2 (gf/mm²): -5.1804 (compression)
 - theta_p (degrees): 45
-- sigma_vM (gf/mm²): 8.9728
+- sigma_vM (gf/mm²): 8.9727
 
 **Top surface**
 - sigma_x = 6 M(60) / (b h^2) (gf/mm²): 629.424
