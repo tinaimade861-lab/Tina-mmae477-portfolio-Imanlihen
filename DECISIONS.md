@@ -11,8 +11,9 @@ MY DECISIONS
 
 |2026-09-11| going forward with the 02 file measuremnet of 20 x 2mm carbon fiber plate and used the self weight corrected load at 0 and 60mm.
 
-|2026-10-06| I will retain the current frame geometry and 2 mm arm-root fillets for further evaluation.
+|2026-10-06| (For 05 homework) I will retain the current frame geometry and 2 mm arm-root fillets for further evaluation.
 
 Evidence: The CAD frame mass is 42.60 g. The sampled filleted hover stresses were 7.62, 7.75, and 7.83 MPa with increasing mesh refinement. The full-throttle motor-mount displacement was 2.49 mm, approximately 3.52% of the 70.71 mm arm length. Results are recorded in 05-frame-fea/fea-results.csv.
 
-Remaining uncertainty: The calculated factor of safety of 5.46 is provisional. Material tensile strength and the highest relevant stress require verification though, and the full-throttle stress scaling discrepancy remains unresolved. This decision carries the geometry forward for evaluation rather than confirming structural approval.
+Remaining uncertainty: The calculated factor of safety of 5.46 is provisional. Material tensile strength and the highest relevant stress i feel require more verification though.
+
