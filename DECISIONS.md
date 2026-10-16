@@ -10,3 +10,9 @@ MY DECISIONS
 |2026-09-04 | i decided to use a 20 × 2 mm carbon-fiber plate and 10 mm OD × 0.45 mm wall aluminum tube. i choose this parts becauase they are two real candidates to compare, though i havent proved they were suitable drone arms. The manufacturer also sells a 2 mm-thick sheet and provides its density. I chose 20 mm as a starting strip width that could be cut from that sheet. then i used the actual example size linked in the instructions. the hollow cross-section allows for comparing a tube against a solid flat plate. I stil dont know if they withstand flight and landing loads without breaking, yielding, or buckling. if they Will they bend or twist too much and affect motor alignment?How will the motor and frame connect? As Drilling the plate could weaken it locally, and clamping the thin tube could crush it, etc.
 
 |2026-09-11| going forward with the 02 file measuremnet of 20 x 2mm carbon fiber plate and used the self weight corrected load at 0 and 60mm.
+
+|2026-10-06| I will retain the current frame geometry and 2 mm arm-root fillets for further evaluation.
+
+Evidence: The CAD frame mass is 42.60 g. The sampled filleted hover stresses were 7.62, 7.75, and 7.83 MPa with increasing mesh refinement. The full-throttle motor-mount displacement was 2.49 mm, approximately 3.52% of the 70.71 mm arm length. Results are recorded in 05-frame-fea/fea-results.csv.
+
+Remaining uncertainty: The calculated factor of safety of 5.46 is provisional. Material tensile strength and the highest relevant stress require verification though, and the full-throttle stress scaling discrepancy remains unresolved. This decision carries the geometry forward for evaluation rather than confirming structural approval.
