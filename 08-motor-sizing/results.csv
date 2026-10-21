@@ -1,27 +1,27 @@
-step,quantity,value,units,source / notes
-1,vehicle weight W,,g,onboard total from sizing-table.csv
-1,battery cell count,,S,
-1,battery nominal voltage V,,V,3.7 V per cell
-2,hover thrust per motor T_hover,,g,W / 4
-3,motor (name and KV),,,
-3,propeller,,,
-3,thrust table source,,,name + link
-3,hover throttle,,%,from thrust table; interpolate if needed
-3,hover current (battery),,A,per motor
-3,hover rpm,,rpm,
-3,full-throttle thrust T_max,,g,per motor
-3,full-throttle current I_max,,A,per motor
-3,full-throttle rpm,,rpm,
-3,hover margin T_hover / T_max,,%,target <= 35%
-4,no-load speed KV x V,,rpm,
-4,full-throttle rpm / no-load speed,,-,should be below 1
-4,torque constant Kt,,N m/A,9.55 / KV
-4,hover motor current I_battery / throttle,,A,
-4,hover torque,,N m,Kt x motor current
-4,hover torque,,gf mm,1 N m = 101972 gf mm
-4,Q/T at hover,,mm,Lab 07 assumed 15 mm
-5,ESC rating per motor,,A,target >= 1.2 x I_max
-5,battery capacity,,mAh,
-5,battery C-rating,,C,
-5,battery maximum current,,A,target >= 4 x I_max
-6,estimated hover time,,min,aim for >= 5 min
+﻿step,quantity,value,units,source / notes
+1,vehicle weight W,566.4,g,onboard total from sizing-table.csv
+1,battery cell count,6,S,
+1,battery nominal voltage V,22.2,V,3.7 V per cell
+2,hover thrust per motor T_hover,141.6,g,W / 4
+3,motor (name and KV),EMAX ECO II 2207 1700KV ,,carried from 01
+3,propeller,Gemfan Hurricane 51466 V2,,Used gemfan Hurricane 51466 V2. Test data uses Dalprop 5047 as a substitute; performance may differ
+3,thrust table source,KremerFPV — Emax ECO II 2207 Thrust Test,,EmaxEcoII-2207.pdf - Google Drive   /   https://drive.google.com/file/d/1mxNoP6EISq1s5MTH5Y88fuK34bwNmdS1/view
+3,hover throttle,21,%,from thrust table; interpolate if needed
+3,hover current (battery),1.29,A,Interpolated from PDF’s 1700KV/6S table: 126.77 gf at 1.15 A and 275.22 gf at 2.63 A.
+3,hover rpm,N/A,rpm,source doesn’t report RPM
+3,full-throttle thrust T_max,1629.16,gf,per motor
+3,full-throttle current I_max,37.7,A,per motor
+3,full-throttle rpm,N/A,rpm,Source does not report RPM
+3,hover margin T_hover / T_max,8.69,%,target <= 35%
+4,no-load speed KV x V,37740,rpm,
+4,full-throttle rpm / no-load speed,N/A,-,I cannot calculate without measured full-throttle RPM
+4,torque constant Kt,0.005618,N m/A,9.55 / KV
+4,hover motor current I_battery / throttle,6.18,A,
+4,hover torque,0.03472,N m,Kt x motor current
+4,hover torque,3540,gf mm,1 N m = 101972 gf mm
+4,Q/T at hover,25,mm,Lab 07 assumed 15 mm
+5,ESC rating per motor,50,A,target >= 1.2 x I_max
+5,battery capacity,1300,mAh,
+5,battery C-rating,120,C,
+5,battery maximum current,156,A,target >= 4 x I_max
+6,estimated hover time,12.02,min,aim for >= 5 min
