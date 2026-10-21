@@ -1,0 +1,15 @@
+﻿Component,Onboard or Ground,Qty,Unit mass (g),Total mass (g),Part found (name + link),Price ($),Notes
+Frame,Onboard,1,100,100,n/a - assumed,n/a,"FIXED VALUE - designed later in the course, do not change"
+Wiring / Connectors / Power Distribution,Onboard,1,20,20,n/a - assumed,n/a,"FIXED VALUE - given allowance, do not change"
+Motors,Onboard,4,33.4,133.6,EMAX ECO II 2207 1700KV                                       + https://www.bhphotovideo.com/c/product/1818738-REG/emax_eco222071700_eco_ii_2207_brushless.html ,15.99,"                     1700KV, 3–6S. Independent bench-test thrust source: KremerFPV, ""EMAX ECO II 2207 - Thrust Tests & Flight Footage"" – https://www.youtube.com/watch?v=--E1v2EwDhE.  "
+ESC (4-in-1),Onboard,1,13.8,13.8,Holybro Tekko32 F4 4-in-1 50A ESC                              + https://holybro.com/products/tekko32-f4-4in1-50a-esc,62.99,supports 4-6S and is compatible with 6S battery
+Propellers (+ spares),Onboard,4,4.2,16.8,Gemfan Hurricane 51466 V2 3-Blade Propeller (Set of 4)           + https://www.getfpv.com/gemfan-hurricane-51466-v2-3-blade-propeller-mck-edition-set-of-4.html,8.98,buy spares; only the 4 flying count toward mass. Two sets will be bought so in total 4 installed + 4 spares
+Battery (LiPo),Onboard,1,208,208,Tattu R-Line Version 3.0 1300mAh 6S 120C 22.2V LiPo Battery             + https://www.genstattu.com/ta-rl3-120c-1300-6s1p.html,52.99,"22.2V nominal, 1300 mAh, continous discharge"
+Flight Controller,Onboard,1,8,8,Holybro Kakute H7 V1.5                                              + https://holybro.com/products/kakute-h7,62,compatible with ArduPilot and its light
+RC Receiver,Onboard,1,2.2,2.2,RadioMaster RP1 V2 ExpressLRS 2.4GHz Nano Receiver                     + https://radiomasterrc.com/products/rp1-expresslrs-2-4ghz-nano-receiver,18.99,receiver only - matched to your transmitter
+RC Transmitter,Ground - excluded,1,204,204,RadioMaster T8L ELRS Radio Controller                + https://radiomasterrc.com/products/t8l-radio-controller,34.99,handheld controller; does not count toward vehicle mass. Will excluded from total mass sum
+Companion Computer (Track A only),Onboard,1,46,46,https://www.canakit.com/raspberry-pi-5-4gb.html?cid=USD&src=raspberrypi,110,4GB RAM companion computer for autonomous vision/navigation tasks. Requires dedicated regulated 5V power supply; do not power directly from the flight controller Battery Eliminator Circuit (BEC)
+Camera (Track A only),Onboard,1,4,4,Raspberry Pi Camera Module 3 Wide NoIR         + https://www.adafruit.com/product/5660,38.5,"11.9 MP Sony IMX708 sensor, has autofocus, 120° diagonal field of view, NoIR version for infrared sensitivity; and compatible with Raspberry Pi 5."
+GPS Module (Track A only),Onboard,1,14,14,Holybro Micro M10 GPS  + https://holybro.com/products/micro-m10-gps,27.99,compatible with ArduPilot/PX4-style flight-controller setups
+,,,,,,,
+Total (Onboard only),,,sum total is,566.4,,,sum of Total mass for all Onboard rows - this is your W

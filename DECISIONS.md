@@ -17,3 +17,4 @@ Evidence: The CAD frame mass is 42.60 g. The sampled filleted hover stresses wer
 
 Remaining uncertainty: The calculated factor of safety of 5.46 is provisional. Material tensile strength and the highest relevant stress i feel require more verification though.
 
+|2026-10-16|  I retained the EMAX ECO II 2207 1700KV motors, Gemfan 51466 V2 propellers, 50A ESC, and 6S 1300mAh 120C battery; KremerFPV’s Dalprop 5047 substitute test data supports the sizing targets for this lab, but RPM verification remains incomplete.
