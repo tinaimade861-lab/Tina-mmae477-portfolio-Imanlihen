@@ -18,3 +18,8 @@ Evidence: The CAD frame mass is 42.60 g. The sampled filleted hover stresses wer
 Remaining uncertainty: The calculated factor of safety of 5.46 is provisional. Material tensile strength and the highest relevant stress i feel require more verification though.
 
 |2026-10-16|  I retained the EMAX ECO II 2207 1700KV motors, Gemfan 51466 V2 propellers, 50A ESC, and 6S 1300mAh 120C battery; KremerFPV’s Dalprop 5047 substitute test data supports the sizing targets for this lab, but RPM verification remains incomplete.
+
+|2026-11-26| 
+| Decision | Choice | Reason | Evidence |
+|---|---|---|---|
+| Flight controller | Keep Holybro Kakute H7 V1.5 and separate Tekko32 F4 50A ESC | Smaller, lighter, and less expensive than the Pixhawk 6C Mini. Supports ArduPilot. ESC rating of 50A exceeds the required 45.24A. Mounting clearance and delivery still need checking. | [Kakute](https://holybro.com/products/kakute-h7), [ArduPilot support](https://ardupilot.org/copter/docs/common-holybro-kakuteh7.html), [ESC](https://holybro.com/products/tekko32-f4-4in1-50a-esc) |
